@@ -6,7 +6,7 @@ subtitle: Postdoctoral Researcher, <a href="https://www.chemistry.utoronto.ca/">
 
 profile:
   align: right
-  image: seongmin-kim-profile.jpg
+  image: # photo hidden on purpose; set back to seongmin-kim-profile.jpg to show it
   image_circular: false # rounded rectangle; a circle would cut the photo down to a face crop
   more_info: # left empty; the office address lives in the CV contact block
 
