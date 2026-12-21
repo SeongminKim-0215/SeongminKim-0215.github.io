@@ -1,5 +1,8 @@
 # Journal abbreviations used as `abbr` in _bibliography/papers.bib.
 # `url` links the badge; add a `color` (hex) to override the default badge color.
+"Nat. Mach. Intell.":
+  url: https://www.nature.com/natmachintell/
+
 "Nat. Rev. Methods Primers":
   url: https://www.nature.com/nrmp/
 
