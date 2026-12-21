@@ -173,11 +173,6 @@ textarea,
     font-size: 1.5rem;
   }
 
-  h2 small {
-    font-size: 0.9rem;
-    color: var(--global-text-color-light);
-  }
-
   ul {
     margin: 0;
     padding: 0;
@@ -200,8 +195,18 @@ textarea,
     color: var(--global-text-color-light);
   }
 
-  .rep-doi {
-    font-size: 0.9rem;
+  // Same look as the link buttons in the full list, whose theme rule only
+  // reaches `.publications ol.bibliography`.
+  .links a.btn {
+    margin-left: 0;
+    padding: 0.25rem 1rem;
+    border: 1px solid var(--global-text-color);
+    color: var(--global-text-color);
+
+    &:hover {
+      border-color: var(--global-theme-color);
+      color: var(--global-theme-color);
+    }
   }
 }
 
