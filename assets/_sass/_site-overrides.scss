@@ -162,6 +162,50 @@ textarea,
 }
 
 // -----------------------------------------------------------------------------
+// Representative papers (top of the Publications page)
+// -----------------------------------------------------------------------------
+
+.rep-papers {
+  margin: 1.5rem 0 3rem;
+
+  h2 {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+  }
+
+  h2 small {
+    font-size: 0.9rem;
+    color: var(--global-text-color-light);
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    display: flex;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+  }
+
+  li > div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .rep-label {
+    flex: 0 0 1.75rem;
+    color: var(--global-text-color-light);
+  }
+
+  .rep-doi {
+    font-size: 0.9rem;
+  }
+}
+
+// -----------------------------------------------------------------------------
 // Publication numbering
 // -----------------------------------------------------------------------------
 // Entries carry a number rather than a venue badge: the journal is already
