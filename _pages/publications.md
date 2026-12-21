@@ -1,19 +1,26 @@
 ---
-layout: page
+layout: default
 permalink: /publications/
 title: Publications
-description: "† equal contribution, * corresponding author."
+description: "† equal contribution, * corresponding author"
 nav: true
 nav_order: 1
 ---
 
 <!-- _pages/publications.md -->
 
+<!-- `layout: default` rather than `page`, because the page layout prints one title at
+     the top and this page has two, each in the markup that layout uses. -->
+<div class="post">
+
 <!-- Hand-picked list in its own order, laid out exactly like the full list below.
      That one comes from papers.bib and this one is written out by hand, so when a
      paper's details change (e.g. an accepted paper gets a DOI), update both. -->
-<section class="rep-papers" aria-labelledby="representative-papers">
-  <h2 id="representative-papers">Representative papers</h2>
+<header class="post-header">
+  <h1 class="post-title">Representative papers</h1>
+  <p class="post-description">{{ page.description }}</p>
+</header>
+<article class="rep-papers">
   <div class="publications">
     <ol class="bibliography">
       <li style="list-style-type: 'R1. '">
@@ -78,7 +85,13 @@ nav_order: 1
       </li>
     </ol>
   </div>
-</section>
+</article>
+
+<header class="post-header">
+  <h1 class="post-title">Publications</h1>
+  <p class="post-description">{{ page.description }}</p>
+</header>
+<article>
 
 <!-- Filter by authorship. Hidden until the script runs, so it never shows as a dead control. -->
 <div class="pub-filter" role="group" aria-label="Filter publications by authorship" hidden>
@@ -93,6 +106,8 @@ nav_order: 1
 
 {% bibliography --query @* %}
 
+</div>
+</article>
 </div>
 
 <!-- Inlined rather than linked. As a separate file the script was cached on its own
