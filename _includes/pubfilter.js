@@ -46,11 +46,10 @@
 
   ready(function () {
     var bar = document.querySelector(".pub-filter");
-    // Every list on the page, including the under-review block. Filtering only
-    // the published one left an under-review paper of the wrong authorship on
-    // screen, which reads as the filter being broken.
-    var blocks = document.querySelectorAll(".publications");
-    var lists = document.querySelectorAll(".publications ol.bibliography");
+    // Only the full list. The Representative papers above it share its classes
+    // for styling, but stay on screen and keep their own labels.
+    var blocks = document.querySelectorAll("#published");
+    var lists = document.querySelectorAll("#published ol.bibliography");
     if (!bar || !lists.length) return;
 
     var items = [];

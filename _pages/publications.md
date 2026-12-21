@@ -9,55 +9,75 @@ nav_order: 1
 
 <!-- _pages/publications.md -->
 
-<!-- Hand-picked list, written out by hand so it can keep its own order and citation
-     style. The full list below comes from papers.bib: when a paper's details change
-     (e.g. an accepted paper gets a DOI), update both. -->
+<!-- Hand-picked list in its own order, laid out exactly like the full list below.
+     That one comes from papers.bib and this one is written out by hand, so when a
+     paper's details change (e.g. an accepted paper gets a DOI), update both. -->
 <section class="rep-papers" aria-labelledby="representative-papers">
   <h2 id="representative-papers">Representative papers</h2>
-  <ul>
-    <li>
-      <span class="rep-label">R1)</span>
-      <div>
-        <strong>S. Kim<sup>†</sup></strong>, J. Choi<sup>†</sup>, K. Jang<sup>†</sup>, J. Park, V. Bernales, A. Aspuru-Guzik, Y. Jung<sup>*</sup>, “Multi-agent debate system for inorganic materials design and synthesis”, <em>Nat. Mach. Intell.</em> (2026), Accepted.
-        <div class="links"><a href="https://arxiv.org/abs/2601.15743" class="btn btn-sm z-depth-0" role="button">arXiv</a></div>
-      </div>
-    </li>
-    <li>
-      <span class="rep-label">R2)</span>
-      <div>
-        J. Choi<sup>†</sup>, <strong>S. Kim<sup>†</sup></strong>, Y. Jung<sup>*</sup>, “Synthesis-Aware Materials Redesign via Large Language Models”, <em>J. Am. Chem. Soc.</em> (2025), 147, 43, 39113–39122. (Selected as Cover Art)
-        <div class="links"><a href="https://pubs.acs.org/doi/10.1021/jacs.5c07743" class="btn btn-sm z-depth-0" role="button">DOI</a></div>
-      </div>
-    </li>
-    <li>
-      <span class="rep-label">R3)</span>
-      <div>
-        <strong>S. Kim</strong>, J. Schrier<sup>*</sup>, Y. Jung<sup>*</sup>, “Explainable Synthesizability Prediction of Inorganic Crystal Polymorphs using Large Language Models”, <em>Angew. Chem. Int. Ed.</em> (2025), 64, e202423950.
-        <div class="links"><a href="https://onlinelibrary.wiley.com/doi/full/10.1002/anie.202423950" class="btn btn-sm z-depth-0" role="button">DOI</a></div>
-      </div>
-    </li>
-    <li>
-      <span class="rep-label">R4)</span>
-      <div>
-        <strong>S. Kim</strong>, Y. Jung<sup>*</sup>, J. Schrier<sup>*</sup>, “Large Language Models for Inorganic Synthesis Predictions”, <em>J. Am. Chem. Soc.</em> (2024), 146, 29, 19654–19659.
-        <div class="links"><a href="https://pubs.acs.org/doi/10.1021/jacs.4c05840" class="btn btn-sm z-depth-0" role="button">DOI</a></div>
-      </div>
-    </li>
-    <li>
-      <span class="rep-label">R5)</span>
-      <div>
-        <strong>S. Kim</strong>, J. Noh, G. Gu, S. Chen, Y. Jung<sup>*</sup>, “Predicting Synthesis Recipes of Inorganic Crystal Materials using Elementwise Template Formulation”, <em>Chem. Sci.</em> (2024), 15, 1039–1045.
-        <div class="links"><a href="https://pubs.rsc.org/en/content/articlelanding/2024/sc/d3sc03538g" class="btn btn-sm z-depth-0" role="button">DOI</a></div>
-      </div>
-    </li>
-    <li>
-      <span class="rep-label">R6)</span>
-      <div>
-        J. Choi<sup>†</sup>, <strong>S. Kim<sup>†</sup></strong>, J. Park, J. Choi, S. An, Y. Jung<sup>*</sup>, “AI for Accelerated Materials Discovery: From Generative Design to Autonomous Realization”, <em>Chem. Rev.</em> (2026), 126, 15, 8644–8693.
-        <div class="links"><a href="https://doi.org/10.1021/acs.chemrev.6c00154" class="btn btn-sm z-depth-0" role="button">DOI</a></div>
-      </div>
-    </li>
-  </ul>
+  <div class="publications">
+    <ol class="bibliography">
+      <li style="list-style-type: 'R1. '">
+        <div class="row">
+          <div class="col-sm-10">
+            <div class="title">Multi-agent debate system for inorganic materials design and synthesis</div>
+            <div class="author"><em>S. Kim<sup>†</sup></em>, J. Choi<sup>†</sup>, K. Jang<sup>†</sup>, J. Park, V. Bernales, A. Aspuru-Guzik, and Y. Jung<sup>*</sup></div>
+            <div class="periodical"><em>Nature Machine Intelligence</em>, 2026, accepted</div>
+            <div class="links"><a href="https://arxiv.org/abs/2601.15743" class="btn btn-sm z-depth-0" role="button">arXiv</a></div>
+          </div>
+        </div>
+      </li>
+      <li style="list-style-type: 'R2. '">
+        <div class="row">
+          <div class="col-sm-10">
+            <div class="title">Synthesis-Aware Materials Redesign via Large Language Models</div>
+            <div class="author">J. Choi<sup>†</sup>, <em>S. Kim<sup>†</sup></em>, and Y. Jung<sup>*</sup></div>
+            <div class="periodical"><em>Journal of the American Chemical Society</em>, 2025, 147(43), 39113–39122</div>
+            <div class="links"><a href="https://doi.org/10.1021/jacs.5c07743" class="btn btn-sm z-depth-0" role="button">DOI</a></div>
+          </div>
+        </div>
+      </li>
+      <li style="list-style-type: 'R3. '">
+        <div class="row">
+          <div class="col-sm-10">
+            <div class="title">Explainable Synthesizability Prediction of Inorganic Crystal Polymorphs using Large Language Models</div>
+            <div class="author"><em>S. Kim</em>, J. Schrier<sup>*</sup>, and Y. Jung<sup>*</sup></div>
+            <div class="periodical"><em>Angewandte Chemie International Edition</em>, 2025, 64, e202423950</div>
+            <div class="links"><a href="https://doi.org/10.1002/anie.202423950" class="btn btn-sm z-depth-0" role="button">DOI</a></div>
+          </div>
+        </div>
+      </li>
+      <li style="list-style-type: 'R4. '">
+        <div class="row">
+          <div class="col-sm-10">
+            <div class="title">Large Language Models for Inorganic Synthesis Predictions</div>
+            <div class="author"><em>S. Kim</em>, Y. Jung<sup>*</sup>, and J. Schrier<sup>*</sup></div>
+            <div class="periodical"><em>Journal of the American Chemical Society</em>, 2024, 146(29), 19654–19659</div>
+            <div class="links"><a href="https://doi.org/10.1021/jacs.4c05840" class="btn btn-sm z-depth-0" role="button">DOI</a></div>
+          </div>
+        </div>
+      </li>
+      <li style="list-style-type: 'R5. '">
+        <div class="row">
+          <div class="col-sm-10">
+            <div class="title">Predicting Synthesis Recipes of Inorganic Crystal Materials using Elementwise Template Formulation</div>
+            <div class="author"><em>S. Kim</em>, J. Noh, G. Gu, S. Chen, and Y. Jung<sup>*</sup></div>
+            <div class="periodical"><em>Chemical Science</em>, 2024, 15, 1039–1045</div>
+            <div class="links"><a href="https://doi.org/10.1039/D3SC03538G" class="btn btn-sm z-depth-0" role="button">DOI</a></div>
+          </div>
+        </div>
+      </li>
+      <li style="list-style-type: 'R6. '">
+        <div class="row">
+          <div class="col-sm-10">
+            <div class="title">AI for Accelerated Materials Discovery: From Generative Design to Autonomous Realization</div>
+            <div class="author">J. Choi<sup>†</sup>, <em>S. Kim<sup>†</sup></em>, J. Park, J. Choi, S. An, and Y. Jung<sup>*</sup></div>
+            <div class="periodical"><em>Chemical Reviews</em>, 2026, 126(15), 8644–8693</div>
+            <div class="links"><a href="https://doi.org/10.1021/acs.chemrev.6c00154" class="btn btn-sm z-depth-0" role="button">DOI</a></div>
+          </div>
+        </div>
+      </li>
+    </ol>
+  </div>
 </section>
 
 <!-- Filter by authorship. Hidden until the script runs, so it never shows as a dead control. -->
