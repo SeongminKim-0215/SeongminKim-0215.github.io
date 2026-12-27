@@ -218,7 +218,7 @@ textarea,
   // A fixed column on wider screens, so titles wrap at the same width whether
   // or not the entry has a button.
   @media (min-width: 576px) {
-    grid-template-columns: minmax(0, 1fr) 8rem;
+    grid-template-columns: minmax(0, 1fr) 4rem;
   }
 }
 
