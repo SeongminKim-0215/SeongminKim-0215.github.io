@@ -196,6 +196,36 @@ textarea,
   color: var(--global-text-color-light);
 }
 
+// The DOI / arXiv buttons sit at the right edge of each entry, under the year
+// heading, instead of on a line of their own below the journal.
+.publications ol.bibliography > li > .row > .col-sm-10 {
+  display: grid;
+  flex: 0 0 100%;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 1rem;
+  max-width: 100%;
+
+  > * {
+    grid-column: 1;
+  }
+
+  > .links {
+    grid-column: 2;
+    grid-row: 1 / span 4;
+    justify-self: end;
+  }
+
+  // A fixed column on wider screens, so titles wrap at the same width whether
+  // or not the entry has a button.
+  @media (min-width: 576px) {
+    grid-template-columns: minmax(0, 1fr) 8rem;
+  }
+}
+
+.publications ol.bibliography li .links a.btn {
+  margin: 0;
+}
+
 // The theme draws the year headings at 10% black, which all but disappears.
 .publications h2.bibliography {
   color: #6b6b6b;
