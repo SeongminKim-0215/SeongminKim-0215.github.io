@@ -26,7 +26,7 @@ latest_posts:
 
 I develop AI models to discover new materials and new chemistry. I am a postdoctoral researcher in [The Matter Lab](https://www.matter.toronto.edu/) at the University of Toronto with [Prof. Alán Aspuru-Guzik](https://matter.toronto.edu/basic-content-page/about-alan) and [Prof. Varinia Bernales](https://matter.toronto.edu/basic-content-page/about-varinia).
 
-I received my Ph.D. in Chemical and Biomolecular Engineering from KAIST, working on AI for material synthesis with [Prof. Yousung Jung](https://micc.snu.ac.kr/professor/), and continued as a postdoc in his group at Seoul National University. Before that, I studied lithium-ion battery materials for my M.S. at Seoul National University with [Prof. Kyu Tae Lee](https://electrochem.snu.ac.kr/), and received my B.S. in Chemical Engineering from POSTECH.
+I received my Ph.D. in Chemical and Biomolecular Engineering from KAIST, working on AI for material synthesis with [Prof. Yousung Jung](https://micc.snu.ac.kr/professor/), and continued as a postdoc in his group at Seoul National University. Before that, I studied lithium-ion battery materials for my M.S. at Seoul National University with [Prof. Kyu Tae Lee](https://electrochem.snu.ac.kr/bbs/board.php?bo_table=sub2_1), and received my B.S. in Chemical Engineering from POSTECH.
 
 <section class="home-research" aria-label="Research">
 {% include research-overview.liquid %}
